@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #061b15; color: #fff1cc; font: 100%/1.4 system-ui, sans-serif; }
+main { max-width: 900px; margin-inline: auto; }
+.poster { position: relative; }
+.poster img { display: block; width: 100%; height: auto; }
+.hotspot { position: absolute; border-radius: 1em; }
+.hotspot:focus-visible, nav a:focus-visible { outline: 3px solid #fff1cc; outline-offset: 2px; }
+@media (hover: hover) {
+  .hotspot:hover { box-shadow: 0 0 0 2px #ffe08a; }
+}
+nav { padding: 1rem; }
+nav ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; grid-template-columns: 1fr 1fr; }
+nav a { display: flex; align-items: center; min-height: 44px; padding: .55rem .75rem; background: #0b2a21; color: inherit; border-radius: .4rem; }
+@media (max-width: 540px) {
+  nav ul { grid-template-columns: 1fr; }
+}
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.download { left: 5.21327%; top: 29.30919%; width: 42.08531%; height: 12.07243%; }
+.instalar { left: 5.02370%; top: 49.76526%; width: 44.26540%; height: 21.73038%; }
+.combater { left: 51.09005%; top: 49.76526%; width: 44.07583%; height: 21.73038%; }
+.adestrar { left: 5.02370%; top: 72.09926%; width: 44.26540%; height: 21.05969%; }
+.apoiar { left: 51.09005%; top: 72.09926%; width: 44.07583%; height: 21.05969%; }

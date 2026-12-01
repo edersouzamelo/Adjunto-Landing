@@ -1,0 +1,36 @@
+{
+  "framework": null,
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/download",
+      "destination": "https://github.com/edersouzamelo/Adjunto/releases",
+      "permanent": false
+    },
+    {
+      "source": "/instalar",
+      "destination": "https://www.youtube.com/watch?v=BQ_3mqkU1e4&t=18s",
+      "permanent": false
+    },
+    {
+      "source": "/combater",
+      "destination": "https://www.youtube.com/watch?v=dlHJFnBcDYA",
+      "permanent": false
+    },
+    {
+      "source": "/adestrar",
+      "destination": "https://www.youtube.com/watch?v=AtsaQi7Y5Sc",
+      "permanent": false
+    },
+    {
+      "source": "/apoiar",
+      "destination": "https://www.youtube.com/watch?v=e7aEv3I8nEA&t=485s",
+      "permanent": false
+    },
+    {
+      "source": "/canal",
+      "destination": "https://www.youtube.com/@AppAdjunto",
+      "permanent": false
+    }
+  ]
+}
