@@ -51,3 +51,6 @@ nav a { display: flex; align-items: center; min-height: 44px; padding: .55rem .7
 .demo-rodape { left: 2.85714%; top: 92.19621%; width: 94.50549%; height: 7.24638%; }
 .demo-jump { padding-inline: 1rem; text-align: center; }
 .demo-jump a { color: inherit; }
+
+.video-demo { max-width: 820px; }
+.video-demo video { display: block; width: 100%; height: auto; margin: .8rem auto; background: #000; border-radius: .65rem; }
