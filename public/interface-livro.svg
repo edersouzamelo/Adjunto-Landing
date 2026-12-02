@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 68">
+ <defs><mask id="cut"><path fill="white" d="M13 4h38l3 3v11h-5a5 5 0 0 0 0 10h5v9h-5a5 5 0 0 0 0 10h5v6H16a4 4 0 0 0 0 8h39v3H15C7 64 6 59 6 55V13c0-5 2-9 7-9Z"/><path fill="none" stroke="black" stroke-width="2" d="M14 5v48M19 12h27q0 4 4 4v30q-4 0-4 4H22q0-4-4-4V16q4 0 4-4M15 57h38"/></mask></defs>
+ <path fill="#185845" mask="url(#cut)" d="M0 0h64v64H0Z"/>
+ <path fill="#185845" fill-rule="evenodd" d="M48 20h10v6H48a3 3 0 0 1 0-6Zm-1 3a1 1 0 1 0 2 0 1 1 0 0 0-2 0Zm1 16h10v6H48a3 3 0 0 1 0-6Zm-1 3a1 1 0 1 0 2 0 1 1 0 0 0-2 0Z"/>
+</svg>

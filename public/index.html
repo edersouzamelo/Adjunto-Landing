@@ -37,6 +37,7 @@
       <a class="hotspot adestrar" href="/adestrar" aria-label="Como configurar o acesso e criar regras de automação"></a>
       <a class="hotspot apoiar" href="/apoiar" aria-label="Como organizar rotinas e receber alertas"></a>
     </div>
+    <p class="demo-jump"><a href="#interface">Explorar a interface do Adjunto</a></p>
     <nav aria-label="Downloads e tutoriais">
       <ul>
         <li><a href="/download">Baixar a versão mais recente</a></li>
@@ -47,6 +48,91 @@
         <li><a href="/canal">Canal oficial do Adjunto no YouTube</a></li>
       </ul>
     </nav>
+    <section class="demo" id="interface" aria-labelledby="demo-title">
+      <h2 id="demo-title">Conheça a interface do Adjunto</h2>
+      <p>Toque ou clique nos cartões e nos controles para descobrir o que cada um faz.</p>
+      <div class="demo-screen">
+        <img src="/interface-adjunto.webp" width="455" height="897" loading="lazy" alt="Tela inicial da extensão Adjunto com uma conta de demonstração.">
+        <button class="demo-target demo-inicio" type="button" popovertarget="sobre-inicio" aria-label="Início"></button>
+        <button class="demo-target demo-avisos" type="button" popovertarget="sobre-avisos" aria-label="Avisos"><img src="/interface-sino.svg" alt="" width="32" height="32"></button>
+        <button class="demo-target demo-ajuda" type="button" popovertarget="sobre-ajuda" aria-label="Ajuda"><img src="/interface-livro.svg" alt="" width="32" height="32"></button>
+        <button class="demo-target demo-zoom" type="button" popovertarget="sobre-zoom" aria-label="Tamanho da interface"></button>
+        <button class="demo-target demo-conta" type="button" popovertarget="sobre-conta" aria-label="Conta ativa"></button>
+        <button class="demo-target demo-execucao" type="button" popovertarget="sobre-execucao" aria-label="Controles de execução"></button>
+        <button class="demo-target demo-adestrar" type="button" popovertarget="sobre-adestrar" aria-label="Adestrar"></button>
+        <button class="demo-target demo-combater" type="button" popovertarget="sobre-combater" aria-label="Combater"></button>
+        <button class="demo-target demo-preparar" type="button" popovertarget="sobre-preparar" aria-label="Preparar"></button>
+        <button class="demo-target demo-atacar" type="button" popovertarget="sobre-atacar" aria-label="Atacar"></button>
+        <button class="demo-target demo-apoiar" type="button" popovertarget="sobre-apoiar" aria-label="Apoiar"></button>
+        <button class="demo-target demo-defender" type="button" popovertarget="sobre-defender" aria-label="Defender"></button>
+        <button class="demo-target demo-rodape" type="button" popovertarget="sobre-rodape" aria-label="Links do rodapé"></button>
+      </div>
+      <div class="demo-note" id="sobre-inicio" popover role="region" aria-labelledby="titulo-inicio">
+        <h3 id="titulo-inicio">Início</h3>
+        <p>Volta à tela principal, onde ficam os seis módulos do Adjunto.</p>
+        <button type="button" popovertarget="sobre-inicio" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-avisos" popover role="region" aria-labelledby="titulo-avisos">
+        <h3 id="titulo-avisos">Avisos</h3>
+        <p>Abre a central de avisos do Adjunto.</p>
+        <button type="button" popovertarget="sobre-avisos" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-ajuda" popover role="region" aria-labelledby="titulo-ajuda">
+        <h3 id="titulo-ajuda">Ajuda</h3>
+        <p>Abre a ajuda do Adjunto para consultar orientações e buscar informações sobre os módulos.</p>
+        <button type="button" popovertarget="sobre-ajuda" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-zoom" popover role="region" aria-labelledby="titulo-zoom">
+        <h3 id="titulo-zoom">Tamanho da interface</h3>
+        <p>Os controles A− e A+ diminuem ou aumentam o tamanho dos elementos. O percentual indica a escala atual.</p>
+        <button type="button" popovertarget="sobre-zoom" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-conta" popover role="region" aria-labelledby="titulo-conta">
+        <h3 id="titulo-conta">Conta ativa</h3>
+        <p>Mostra a conta selecionada e a quantidade de regras associadas. Use o seletor para alternar entre as suas contas configuradas.</p>
+        <button type="button" popovertarget="sobre-conta" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-execucao" popover role="region" aria-labelledby="titulo-execucao">
+        <h3 id="titulo-execucao">Controles de execução</h3>
+        <p>Reúne controles de navegação e execução das rotinas do Adjunto, como iniciar, pausar, parar e repetir.</p>
+        <button type="button" popovertarget="sobre-execucao" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-adestrar" popover role="region" aria-labelledby="titulo-adestrar">
+        <h3 id="titulo-adestrar">Adestrar</h3>
+        <p>Crie e confira regras que identificam documentos por critérios definidos por você e indicam como encaminhá-los.</p>
+        <button type="button" popovertarget="sobre-adestrar" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-combater" popover role="region" aria-labelledby="titulo-combater">
+        <h3 id="titulo-combater">Combater</h3>
+        <p>Execute rotinas de encaminhamento no SPED com as regras cadastradas e acompanhe o andamento.</p>
+        <button type="button" popovertarget="sobre-combater" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-preparar" popover role="region" aria-labelledby="titulo-preparar">
+        <h3 id="titulo-preparar">Preparar</h3>
+        <p>Configure a conta do SPED e os destinatários que serão usados nas regras de encaminhamento.</p>
+        <button type="button" popovertarget="sobre-preparar" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-atacar" popover role="region" aria-labelledby="titulo-atacar">
+        <h3 id="titulo-atacar">Atacar</h3>
+        <p>Extraia documentos do SPED e consolide o conteúdo para consulta e análise.</p>
+        <button type="button" popovertarget="sobre-atacar" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-apoiar" popover role="region" aria-labelledby="titulo-apoiar">
+        <h3 id="titulo-apoiar">Apoiar</h3>
+        <p>Acesse ferramentas para redigir e revisar minutas, anexar arquivos, consultar relatórios, agrupar destinatários e organizar prazos.</p>
+        <button type="button" popovertarget="sobre-apoiar" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-defender" popover role="region" aria-labelledby="titulo-defender">
+        <h3 id="titulo-defender">Defender</h3>
+        <p>Defina assuntos de interesse e receba alertas quando aparecerem documentos que correspondam aos seus critérios.</p>
+        <button type="button" popovertarget="sobre-defender" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+      <div class="demo-note" id="sobre-rodape" popover role="region" aria-labelledby="titulo-rodape">
+        <h3 id="titulo-rodape">Links do rodapé</h3>
+        <p>O rodapé da extensão reúne os termos de uso, os tutoriais, o download de novas versões e o contato com o desenvolvedor.</p>
+        <button type="button" popovertarget="sobre-rodape" popovertargetaction="hide" autofocus>Fechar</button>
+      </div>
+    </section>
   </main>
 </body>
 </html>

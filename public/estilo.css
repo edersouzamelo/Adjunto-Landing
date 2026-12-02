@@ -20,3 +20,34 @@ nav a { display: flex; align-items: center; min-height: 44px; padding: .55rem .7
 .combater { left: 51.09005%; top: 49.76526%; width: 44.07583%; height: 21.73038%; }
 .adestrar { left: 5.02370%; top: 72.09926%; width: 44.26540%; height: 21.05969%; }
 .apoiar { left: 51.09005%; top: 72.09926%; width: 44.07583%; height: 21.05969%; }
+
+.demo { margin: 1rem auto 2rem; padding: 0 1rem; max-width: 625px; text-align: center; }
+.demo h2 { margin-bottom: .35rem; }
+.demo p { margin: 0 0 1rem; }
+.demo-screen { position: relative; max-width: 455px; margin-inline: auto; }
+.demo-screen > img { display: block; width: 100%; height: auto; border-radius: .7rem; }
+.demo-target { position: absolute; display: grid; place-items: center; padding: 0; border: 0; background: transparent; border-radius: .45rem; cursor: pointer; }
+.demo-target:focus-visible { outline: 3px solid #b87316; outline-offset: 1px; }
+@media (hover: hover) { .demo-target:hover { box-shadow: inset 0 0 0 2px #a76b13; } }
+.demo-target img { width: 68%; max-height: 72%; pointer-events: none; }
+.demo-note { box-sizing: border-box; width: min(26rem, calc(100% - 2rem)); padding: 1.3rem; border: 1px solid #c9a25e; border-radius: .8rem; background: #102e24; color: #fff1cc; box-shadow: 0 .8rem 3rem #0007; }
+.demo-note::backdrop { background: #001c1580; }
+.demo-note h3 { margin: 0 0 .6rem; }
+.demo-note p { margin: 0 0 1rem; }
+.demo-note button { min-height: 44px; border: 0; border-radius: .35rem; padding: 0 .9rem; background: #fff1cc; color: #102e24; font: inherit; cursor: pointer; }
+
+.demo-inicio { left: 1.75824%; top: 16.49944%; width: 8.35165%; height: 5.35117%; }
+.demo-avisos { left: 10.10989%; top: 16.49944%; width: 8.79121%; height: 5.35117%; }
+.demo-ajuda { left: 18.90110%; top: 16.49944%; width: 9.45055%; height: 5.35117%; }
+.demo-zoom { left: 28.57143%; top: 16.49944%; width: 29.01099%; height: 5.35117%; }
+.demo-conta { left: 58.24176%; top: 16.49944%; width: 39.78022%; height: 4.68227%; }
+.demo-execucao { left: 66.37363%; top: 6.02007%; width: 31.42857%; height: 8.36120%; }
+.demo-adestrar { left: 3.95604%; top: 23.85730%; width: 45.05495%; height: 16.72241%; }
+.demo-combater { left: 51.20879%; top: 23.85730%; width: 45.05495%; height: 16.72241%; }
+.demo-preparar { left: 3.95604%; top: 41.80602%; width: 45.05495%; height: 16.72241%; }
+.demo-atacar { left: 51.20879%; top: 41.80602%; width: 45.05495%; height: 16.72241%; }
+.demo-apoiar { left: 3.95604%; top: 59.64326%; width: 45.05495%; height: 16.72241%; }
+.demo-defender { left: 51.20879%; top: 59.64326%; width: 45.05495%; height: 16.72241%; }
+.demo-rodape { left: 2.85714%; top: 92.19621%; width: 94.50549%; height: 7.24638%; }
+.demo-jump { padding-inline: 1rem; text-align: center; }
+.demo-jump a { color: inherit; }
