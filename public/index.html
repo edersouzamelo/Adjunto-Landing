@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#061b15">
   <link rel="canonical" href="https://adjunto-app.vercel.app/">
   <link rel="icon" href="/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/estilo.css">
+  <link rel="stylesheet" href="/estilo.css?v=4">
   <meta property="og:title" content="Adjunto | Automação inteligente para sua rotina no SPED.">
   <meta property="og:description" content="Conheça, baixe e aprenda a utilizar o Adjunto.">
   <meta property="og:url" content="https://adjunto-app.vercel.app/">
@@ -37,20 +37,14 @@
       <a class="hotspot adestrar" href="/adestrar" aria-label="Como configurar o acesso e criar regras de automação"></a>
       <a class="hotspot apoiar" href="/apoiar" aria-label="Como organizar rotinas e receber alertas"></a>
     </div>
-    <p class="demo-jump"><a href="#interface">Explorar a interface do Adjunto</a> · <a href="#demonstracao">Ver demonstração em vídeo</a></p>
-    <nav aria-label="Downloads e tutoriais">
-      <ul>
-        <li><a href="/download">Baixar a versão mais recente</a></li>
-        <li><a href="/instalar">Como baixar e instalar a extensão Adjunto</a></li>
-        <li><a href="/combater">Como extrair documentos e despachar em lote</a></li>
-        <li><a href="/adestrar">Como configurar o acesso e criar regras de automação</a></li>
-        <li><a href="/apoiar">Como organizar rotinas e receber alertas</a></li>
-        <li><a href="/canal">Canal oficial do Adjunto no YouTube</a></li>
-      </ul>
+    <nav class="section-nav" aria-label="Explore o Adjunto">
+      <a href="#interface">Explore a interface</a>
+      <a href="#demonstracao">Veja em ação</a>
     </nav>
+    <div class="showcase">
     <section class="demo" id="interface" aria-labelledby="demo-title">
-      <h2 id="demo-title">Conheça a interface do Adjunto</h2>
-      <p>Toque ou clique nos cartões e nos controles para descobrir o que cada um faz.</p>
+      <h2 id="demo-title" class="showcase-title">Conheça a interface</h2>
+      <p class="showcase-copy">Toque nos cartões ou nos controles para ver o que cada um faz.</p>
       <div class="demo-screen">
         <img src="/interface-adjunto.webp" width="455" height="897" loading="lazy" alt="Tela inicial da extensão Adjunto com uma conta de demonstração.">
         <button class="demo-target demo-inicio" type="button" popovertarget="sobre-inicio" aria-label="Início"></button>
@@ -134,13 +128,18 @@
       </div>
     </section>
     <section class="demo video-demo" id="demonstracao" aria-labelledby="video-title">
-      <h2 id="video-title">Demonstração do Adjunto no SPED</h2>
+      <h2 id="video-title" class="showcase-title">Adjunto em ação</h2>
       <video controls playsinline preload="none" width="1024" height="576" aria-describedby="video-versao">
         <source src="/demonstracao-adjunto.mp4?v=2" type="video/mp4">
         <a href="/demonstracao-adjunto.mp4?v=2">Abrir vídeo da demonstração</a>
       </video>
-      <p id="video-versao">Gravação feita com o Adjunto v1.1.25. A interface da versão atual pode ser diferente.</p>
+      <p id="video-versao">Demonstração gravada com o Adjunto <strong>v1.1.25</strong>. A interface da versão atual pode ser diferente.</p>
     </section>
+    </div>
+    <footer class="landing-footer">
+      <a href="/download">Versões no GitHub</a>
+      <a href="/canal">Canal oficial no YouTube</a>
+    </footer>
   </main>
 </body>
 </html>
