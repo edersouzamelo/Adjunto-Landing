@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#061b15">
   <link rel="canonical" href="https://adjunto-app.vercel.app/">
   <link rel="icon" href="/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/estilo.css">
+  <link rel="stylesheet" href="/estilo.css?v=3">
   <meta property="og:title" content="Adjunto | Automação inteligente para sua rotina no SPED.">
   <meta property="og:description" content="Conheça, baixe e aprenda a utilizar o Adjunto.">
   <meta property="og:url" content="https://adjunto-app.vercel.app/">
@@ -37,16 +37,24 @@
       <a class="hotspot adestrar" href="/adestrar" aria-label="Como configurar o acesso e criar regras de automação"></a>
       <a class="hotspot apoiar" href="/apoiar" aria-label="Como organizar rotinas e receber alertas"></a>
     </div>
-    <p class="demo-jump"><a href="#interface">Explorar a interface do Adjunto</a> · <a href="#demonstracao">Ver demonstração em vídeo</a></p>
-    <nav aria-label="Downloads e tutoriais">
-      <ul>
-        <li><a href="/download">Baixar a versão mais recente</a></li>
-        <li><a href="/instalar">Como baixar e instalar a extensão Adjunto</a></li>
-        <li><a href="/combater">Como extrair documentos e despachar em lote</a></li>
-        <li><a href="/adestrar">Como configurar o acesso e criar regras de automação</a></li>
-        <li><a href="/apoiar">Como organizar rotinas e receber alertas</a></li>
-        <li><a href="/canal">Canal oficial do Adjunto no YouTube</a></li>
-      </ul>
+    <nav class="quick-access" aria-label="Downloads e tutoriais">
+      <div class="quick-actions">
+        <a class="action action-primary" href="/download"><span aria-hidden="true">↓</span> Baixar versão mais recente</a>
+        <div class="action-pair">
+          <a class="action" href="#interface">Explorar interface <span aria-hidden="true">↘</span></a>
+          <a class="action" href="#demonstracao"><span aria-hidden="true">▶</span> Ver demonstração</a>
+        </div>
+      </div>
+      <div class="tutorial-panel">
+        <h2>Tutoriais</h2>
+        <ul>
+          <li><a href="/instalar"><span>Instalar a extensão</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="/combater"><span>Extrair e despachar em lote</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="/adestrar"><span>Configurar acesso e regras</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="/apoiar"><span>Organizar rotinas e alertas</span><span aria-hidden="true">↗</span></a></li>
+        </ul>
+        <a class="channel-link" href="/canal">Canal oficial no YouTube <span aria-hidden="true">↗</span></a>
+      </div>
     </nav>
     <section class="demo" id="interface" aria-labelledby="demo-title">
       <h2 id="demo-title">Conheça a interface do Adjunto</h2>
