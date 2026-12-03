@@ -91,6 +91,28 @@ main { background: #051710; }
 }
 #video-versao { margin-bottom: 0; }
 #video-versao strong { color: #ffdf92; }
+.faq-list { display: grid; gap: .65rem; margin-top: 1rem; }
+.faq-list details {
+  border: 1px solid #c79c5377; border-radius: .55rem;
+  background: linear-gradient(150deg, #19382a, #0b1d15);
+}
+.faq-list summary {
+  position: relative; display: flex; align-items: center;
+  min-height: 44px; padding: .7rem 2.4rem .7rem .85rem;
+  border-radius: inherit; cursor: pointer; font-weight: 750; color: #fff2d0;
+}
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after {
+  content: ""; position: absolute; right: 1rem; width: .5rem; height: .5rem;
+  border-right: 2px solid #ffdf92; border-bottom: 2px solid #ffdf92;
+  transform: translateY(-25%) rotate(45deg);
+}
+.faq-list details[open] summary::after { transform: translateY(25%) rotate(225deg); }
+.faq-list summary:focus-visible, .faq-list a:focus-visible {
+  outline: 3px solid #fff1cc; outline-offset: 2px;
+}
+.faq-list p { max-width: 72ch; margin: 0; padding: 0 .85rem .85rem; color: #e1dbc9; }
+.faq-list a { color: #ffdf92; text-underline-offset: .18em; }
 .landing-footer {
   display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1rem;
   border-top: 1px solid #c79c5366;
