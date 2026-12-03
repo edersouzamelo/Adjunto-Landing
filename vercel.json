@@ -4,7 +4,7 @@
   "redirects": [
     {
       "source": "/download",
-      "destination": "https://github.com/edersouzamelo/Adjunto/releases",
+      "destination": "https://raw.githubusercontent.com/edersouzamelo/Adjunto/main/downloads/Adjunto-v2.0.3-Completo.zip",
       "permanent": false
     },
     {
